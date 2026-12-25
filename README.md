@@ -1,28 +1,33 @@
-# Hi, I'm Sid
+# Hi, I'm Sid. I have two Groks and a day job.
 
-I'm a data analyst in London, not a full-stack developer.
-I build real products with Grok Build, and my Grok Bot tests them before anything ships.
+Senior data analyst in London by day. By night I make apps with a very small team:
 
-## What I'm building
+| Who | What they do |
+| --- | --- |
+| **Grok Build** | Writes most of the code |
+| **Grok Bot** | Finds everything wrong with it |
+| **Me** | Settles the argument, decides what ships, takes the blame |
+
+## Things we're making
 
 **[TenderVetted](https://tendervetted.com)**\
-Helps UK bid writers work out which public tenders suit their clients.
-It scores each tender against five fixed rules, so you can see where the score came from. It also answers questions about the tender documents, with the page and quote.
-
-I started it on 21 December 2026. The site is up and I'm testing the product before launch. Right now I'm working on getting it to say "not stated" when the answer isn't there, instead of guessing.
+Tells UK bid writers which public tenders are worth the paperwork, and shows the page and quote behind its answers. Started at 11pm, four days before Christmas. Not launched yet.
 
 **A personal health app**\
-Brings WHOOP, Apple Health, workout, meal and blood test data together.
-The insights are calculated in code, so the same data always gives the same answer. A few friends and family are testing it.
+WHOOP, Apple Health, workouts, meals and blood tests in one place. Basically four or five apps in a trench coat. A few friends and family are testing it.
 
-## How I work
+## Our best bugs so far
 
-1. Grok Build writes most of the code.
-2. My Grok Bot runs it, looks for faults and sends back a fix list.
-3. I decide what gets merged.
+- **The free lunch.** Customers who paused their plan could still use TenderVetted. Grok Bot caught it, and it was fixed the same afternoon.
+- **The know-it-all.** TenderVetted sometimes answers with total confidence when the document doesn't say. I spent part of Christmas morning on this one. We're still working on it.
 
-One it caught: customers who had paused their plan could still use TenderVetted. It was fixed and retested the same afternoon, before anyone had signed up.
+## Also me
 
-Most of my code is private for now, but I'm happy to walk you through it.
+- I used to sell software to big companies. Now I make my own. Customers so far: 0. (It isn't out yet.)
+- A startup I worked at needed course recommendations, and the course site had no API for us. So I collected the whole catalogue and built the recommender myself.
+- I make videos about AI, minus the panic, at [Techspectiv](https://x.com/techspectiv). The latest one made me cringe, so it's getting another edit.
+- My travel photos are at [@artspectiv](https://www.instagram.com/artspectiv/).
+
+Most of my code is private for now. Ask and I'll happily show you around.
 
 [LinkedIn](https://www.linkedin.com/in/subhranildebnath) · [X](https://x.com/techspectiv)
